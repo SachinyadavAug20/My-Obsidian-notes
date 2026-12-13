@@ -60,4 +60,6 @@ making first build
 opened a black window 
 ![[Pasted image 20261213132045.png]]
 now try to make other color
-
+will be making a minimal text editor from scratch.
+initial version(mostly broken)
+![[Pasted image 20261213194108.png]]
