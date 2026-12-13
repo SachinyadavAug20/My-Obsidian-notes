@@ -1,0 +1,63 @@
+::: Long project :::
+
+It will a GUI simple => with agent Luna which you can connect to any LLM via API key and use it.
+will handle everything agent loop skills, task, to-do, planing all agentic dev stuff feature
+## Step 1
+It is supposed to be a great GUI before we add any agent features on top 
+
+---
+Question
+- how to make GUI for all platforms accessible => cross platform more importantly work with my arch Linux also
+  - Use **Rust + GPUI** for the GUI, **embed Neovim via msgpack-RPC**
+  - Skip Electron (Chromium RAM/disk bloat) and Tauri (WebKitGTK on Arch Linux Wayland lacks true native text-rendering performance).
+- how to distribute 1 file and get working in all places 
+  - **one self-contained binary per OS** (with an **AUR package + AppImage** for Arch Linux) rather than trying to force a single cross-OS executable.
+
+---
+Requirements functional
+- should have all every each and every key binding that is in nvim
+- fast motion and minimal NO BLOT ALLOWED => run what is required and make sure have performance at place
+
+---
+Requirement Non-functional
+- salable code
+- clean and follow standard design pattern and principle
+- no single file is tightly coupled 
+- very plug and play design
+
+---
+![[Pasted image 20261212152528.png]]
+- **`meow-core`**: Defines editor traits (`Buffer`, `Command`, `Event`, `Plugin`). Zero GUI or LLM dependencies.
+    
+- **`meow-engine`**: Implements `meow-core` using either `nvim --embed` over msgpack-RPC or a custom rope + Vim keymap engine. Swappable later without touching UI code.
+    
+- **`meow-ui`**: Your GPUI (or Iced) window, renderer, and layout. Dispatches typed actions to `meow-core` and renders state updates.
+    
+- **`meow-luna`**: Plugs in during Step 2 via the `Plugin` trait—subscribing to buffer/file events, registering custom UI panels, and running your provider-agnostic LLM loop (skills, todos, planning) completely decoupled from editor rendering.
+## Version 1
+### target
+- make a text editor that just works
+- need to have nvim binding in it
+will use GPUI
+now just work on the text editor side of things.
+skills
+```bash
+npx skills add longbridge/gpui-kit
+npx skills add cnwzhu/gpui-skills --skill gpui-elements
+npx skills add cnwzhu/gpui-skills --skill gpui-troubleshooting
+npx skills add leonardomso/rust-skills
+npx skills add mrpointer/dotfiles --skill configuring-github-actions
+```
+start scaffolding the project
+for control
+```bash
+npx skills@latest add mattpocock/skills --skill=grill-me --skill=grilling --skill=grill-with-docs
+```
+#### Scaffolding
+done now setup and make this working application
+making first build
+![[Pasted image 20261212233151.png]]
+opened a black window 
+![[Pasted image 20261213132045.png]]
+now try to make other color
+
