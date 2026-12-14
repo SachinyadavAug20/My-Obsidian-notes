@@ -65,3 +65,10 @@ initial version(mostly broken)
 ![[Pasted image 20261213194108.png]]
 basically working 
 ![[Pasted image 20261214000140.png]]
+now working on file system and nvim shortcuts
+```bash
+npx skills add dammyjay93/interface-design --skill interface-design
+npx skills add anthropics/skills --skill frontend-design
+npx skills add superplanehq/superplane --skill clean-code
+```
+
