@@ -63,3 +63,5 @@ now try to make other color
 will be making a minimal text editor from scratch.
 initial version(mostly broken)
 ![[Pasted image 20261213194108.png]]
+basically working 
+![[Pasted image 20261214000140.png]]
