@@ -72,3 +72,9 @@ npx skills add anthropics/skills --skill frontend-design
 npx skills add superplanehq/superplane --skill clean-code
 ```
 
+63/63 passing against real `nvim v0.13.0`
+
+need more skills
+```bash
+npx skills add dammyjay93/interface-design --skill interface-design
+```
