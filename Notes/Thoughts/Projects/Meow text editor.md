@@ -2,6 +2,9 @@
 
 It will a GUI simple => with agent Luna which you can connect to any LLM via API key and use it.
 will handle everything agent loop skills, task, to-do, planing all agentic dev stuff feature
+## High level aims of project
+- Give more control of code to the programmer by providing skill, graphs and ask many many question no guessing what to do by AI => everything explicit and clear
+- that is opinionated way of using LLM for fast save and controlled development(analogies to controlled nuclear reaction)
 ## Step 1
 It is supposed to be a great GUI before we add any agent features on top 
 
