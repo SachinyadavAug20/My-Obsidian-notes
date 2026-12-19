@@ -81,3 +81,22 @@ need more skills
 ```bash
 npx skills add dammyjay93/interface-design --skill interface-design
 ```
+## Version 2
+now it is a good text editor now need to have the AI in the mix.
+##### Do's
+- need to make as many things deterministic as possible.
+- AI should never speak or think on you behave.(you should own you idea not a blind token-maxing).
+- It should ask before making any decision of what every magnitude.
+- will have feature like
+	- prompt proxy => write a prompt and click prompt proxy it will take all resource(like project screenshots) and original prompt give to an agent whose has all skills to make the best prompt and that made prompt is passed to main agent
+	- Image: take image and screenshots and make videos of workflow of the project so can attach in PR description and anything else for smooth work flow 
+	- Human : feed it with text written by you like all you obsidian notes it will make a skill of you language and then, when need to reply to some one it will draft a message based on you language and context(which should be editable and before sending) => mainly used for GitHub reply and stuff
+- 
+##### Don't's
+- AI slop factor => because LLM will make the most generic things which where never part of plan
+##### How will achieve this
+- Skill using skill prompt proxy and timely check using deterministic code.
+- will have a market place for skill so, user can put there own skill
+- To get a LLM via `BYOK`(bring your own key) and will integrate all the RAG and system around that raw LLM.
+- 
+
