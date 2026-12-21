@@ -18,4 +18,5 @@
 - make drawing app but, will have better feature so any laptop user with a track pad can draw thing using there finger simple and easily like a professional.(solving a real problem)
 - "Good game is not good visuals it is good architecture and design" -GTA6
 - Google trends website has cool data use it to make something interesting https://trends.google.com/trends/
+- the input in a neural network is flatten n dimensional matrix => try to get spatial reasoning by using this 3D neural network approach
 - 
