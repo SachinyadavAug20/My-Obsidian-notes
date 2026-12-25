@@ -64,4 +64,3 @@ problems
 	- making component and it's properties
 	- make it connect in order and arrange it
 	- define everything.
-
