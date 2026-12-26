@@ -13,15 +13,36 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Programing/Concepts/LLD/18.Composite design pattern.md",
+                "file": "Notes/Thoughts/Projects/Open Agentic Web Challenge.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "18.Composite design pattern"
+              "title": "Open Agentic Web Challenge"
+            }
+          },
+          {
+            "id": "75c547660f5e8540",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Programing/Concepts/System design 2.0/Question/1.URL shorteners.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "1.URL shorteners"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -80,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "c1a58854d23be9b3",
@@ -187,26 +209,44 @@
       "callout-manager:Insert Callout": false
     }
   },
-  "active": "c7f87a5ccc1803d7",
+  "active": "75c547660f5e8540",
   "lastOpenFiles": [
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226160000.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226155942.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226155702.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226155555.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226155418.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226155349.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226155227.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226154721.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226154327.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226154147.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement/Pasted image 20261226154046.png",
+    "Notes/Programing/Concepts/System design 2.0/Question/attachement",
+    "Notes/Programing/Concepts/System design 2.0/Concept/7.Caching/58.Monolith Vs. Microservices + Docker + Kubernetes.md",
+    "Notes/Programing/Concepts/System design 2.0/Question/1.URL shorteners.md",
+    "Notes/Programing/Concepts/System design 2.0/Question",
+    "Notes/Programing/Concepts/System design 2.0/Concept/7.Caching",
+    "Notes/Programing/Concepts/System design 2.0/Concept/6.DB advance",
+    "Notes/Programing/Concepts/System design 2.0/Concept/5.Streaming",
+    "Notes/Programing/Concepts/System design 2.0/Concept/4.Database types",
+    "Notes/Programing/Concepts/System design 2.0/Concept",
+    "Notes/Thoughts/Projects/Open Agentic Web Challenge.md",
+    "Notes/Thoughts/Quotes.md",
+    "Notes/Thoughts/Ideas.md",
+    "Notes/Thoughts/Projects/Meow text editor.md",
+    "Notes/Programing/Concepts/System design 2.0/Concept/7.Caching/57.Long Polling, Websockets, Server Sent Events.md",
+    "Notes/Programing/Concepts/ML/PyTorch/12.RNN.md",
+    "Notes/Thoughts/Thoughts.md",
+    "Notes/Programing/Concepts/LLD/18.Composite design pattern.md",
     "Notes/Programing/Concepts/LLD/3.ULM Diagram.md",
     "Notes/Programing/Concepts/LLD/4.SOLID design principles.md",
     "Notes/Programing/Concepts/FDE and GenAI/0.Intro.md",
-    "Notes/Programing/Concepts/FDE and GenAI/attachement/Pasted image 20260921213238.png",
-    "Notes/Programing/Concepts/FDE and GenAI/attachement/Pasted image 20260921212506.png",
     "Notes/Programing/languages/SpringBoot/8.CRUD project.md",
-    "Notes/Programing/languages/SpringBoot/attachement/Pasted image 20260715181255.png",
-    "Notes/Programing/languages/SpringBoot/attachement/Pasted image 20260715180101.png",
-    "Notes/Programing/languages/SpringBoot/attachement/Pasted image 20260715163952.png",
     "Notes/Programing/languages/SpringBoot/7.Spring boot core.md",
     "Notes/Programing/Unity/Kitchen/intro.md",
-    "Notes/Programing/Unity/Kitchen/attachement/Pasted image 20260714193558.png",
     "Notes/Programing/Unity/Kitchen/attachement",
     "Notes/Programing/Unity/Kitchen",
-    "Notes/Programing/languages/SpringBoot/attachement/Pasted image 20260714170832.png",
-    "Notes/Programing/languages/SpringBoot/attachement/Pasted image 20260713182741.png",
-    "Notes/Programing/languages/SpringBoot/attachement/Pasted image 20260713182504.png",
-    "Notes/Programing/languages/SpringBoot/attachement/Pasted image 20260713180800.png",
     "Notes/Programing/languages/SpringBoot/6.XML config.md",
     "Notes/Programing/Unity/31.New player.md",
     "Notes/Programing/languages/SpringBoot/5.Bean lifecycle.md",
@@ -216,24 +256,6 @@
     "Notes/Programing/languages/SpringBoot/3.Spring core intro.md",
     "Notes/MIT lectures/COA/0.Intro.md",
     "Notes/MIT lectures/COA/attachement",
-    "Notes/MIT lectures/COA",
-    "Notes/Programing/languages/SpringBoot/2.Apache Maven.md",
-    "Notes/Programing/Unity/28.UI.md",
-    "Notes/Programing/Unity/27.load and save levels.md",
-    "Notes/Programing/languages/SpringBoot/1.First program.md",
-    "Notes/Programing/languages/SpringBoot/attachement",
-    "Notes/Programing/languages/java/35.CompletableFuture, Fork-Join Pool, ThreadLocal & Virtual Threads.md",
-    "Notes/Programing/Unity/26.Health system.md",
-    "Notes/Programing/Unity/25.Player data.md",
-    "Notes/Programing/languages/java/34.Executor framework.md",
-    "Notes/Programing/Unity/24.Multiplayer.md",
-    "Notes/Programing/Unity/23.Assets.md",
-    "Notes/Programing/Unity/22.Menu.md",
-    "Notes/Programing/languages/java/attachement/notes 1.pdf",
-    "Notes/Programing/languages/java/notes.pdf",
-    "Notes/Programing/languages/java/attachement/notes.pdf",
-    "Notes/Programing/languages/java/33.Atomic variable.md",
-    "Notes/Programing/Unity/attachement",
-    "Notes/Programing/Unity"
+    "Notes/Programing/languages/SpringBoot/2.Apache Maven.md"
   ]
 }

@@ -1,4 +1,5 @@
 {
   "textFontFamily": "FiraCode Nerd Font",
-  "cssTheme": "Dracula for Obsidian"
+  "cssTheme": "Dracula for Obsidian",
+  "showRibbon": true
 }
