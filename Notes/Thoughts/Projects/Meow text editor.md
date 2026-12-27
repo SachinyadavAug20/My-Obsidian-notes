@@ -99,22 +99,7 @@ now it is a good text editor now need to have the AI in the mix.
 - Skill using skill prompt proxy and timely check using deterministic code.
 - will have a market place for skill so, user can put there own skill
 - To get a LLM via `BYOK`(bring your own key) and will integrate all the RAG and system around that raw LLM.
-- Will embrace multi-agent by making modular code => different agent work on different part of the code like UI, backend, infra etc(strict determininstic code to prevent agent from interferance)
+- Will embrace multi-agent by making modular code => different agent work on different part of the code like UI, back-end, infra etc(strict deterministic code to prevent agent from interference)
 - Multiple agent fight for same resource like edit a file and trapped in `sed` loop ==>> make them coordinate using deterministic code.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-![[Pasted image 20261224193451.png]]
