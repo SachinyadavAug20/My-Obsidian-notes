@@ -36,3 +36,10 @@ work on dataset => chunks at a time => maximum name is block size.
 ![[Pasted image 20261227163639.png]]
 examples
 ![[Pasted image 20261227163845.png]]
+now, make batch of 32 input and outputs
+![[Pasted image 20261228105913.png]]
+input to transformer
+![[Pasted image 20261228110052.png]]
+make simple model => neural network model => Bigram language model.
+![[Pasted image 20261228110204.png]]
+![[Pasted image 20261228110220.png]]

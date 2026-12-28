@@ -101,5 +101,3 @@ now it is a good text editor now need to have the AI in the mix.
 - To get a LLM via `BYOK`(bring your own key) and will integrate all the RAG and system around that raw LLM.
 - Will embrace multi-agent by making modular code => different agent work on different part of the code like UI, back-end, infra etc(strict deterministic code to prevent agent from interference)
 - Multiple agent fight for same resource like edit a file and trapped in `sed` loop ==>> make them coordinate using deterministic code.
-
-
