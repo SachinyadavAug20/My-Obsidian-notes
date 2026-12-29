@@ -10,4 +10,4 @@
 - "Business is not about building value, it is about building perception of value" -> 
   so, get-up-shut-up-and-fight
 - ![[Pasted image 20261225181510.png]]
-- 
+- "The aim is not to learn another tool/framework it is to develop the capability/competence to deal with anything new in future"
